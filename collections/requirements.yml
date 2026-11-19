@@ -1,7 +1,0 @@
-# ---
-# collections:
-#   - name: bmcintyr.aap_roles
-#     type: git
-#     source: git@github.com:bwmcintyr/bmcintyr.aap_roles.git
-#     version: main
-# ...
